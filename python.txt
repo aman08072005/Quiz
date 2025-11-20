@@ -1,0 +1,10 @@
+Which of the following is used to define a function in Python?|func|define|def|function|c
+What is the output of print(2 ** 3)?|6|8|9|Error|b
+Which of the following data types is immutable in Python?|List|Set|Dictionary|Tuple|d
+What is the correct way to comment a single line in Python?|/* comment */|# comment|// comment|<! comment !>|b
+Which keyword is used to handle exceptions in Python?|try|catch|except|error|c
+What is the output of len([10, 20, 30])?|2|3|4|Error|b
+Which of the following is not a Python data type?|int|float|real|str|c
+Which method is used to add an element to a list?|insert()|append()|add()|extend()|b
+What is the output of bool(0) in Python?|True|False|0|None|b
+What is the correct file extension for Python files?|.py|.python|.p|.pt|a

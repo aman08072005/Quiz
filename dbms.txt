@@ -1,0 +1,10 @@
+Which of the following is used to ensure data accuracy and consistency in a database?|Data Integrity|Data Redundancy|Data Duplication|Data Recovery|a
+Which of the following ensures that foreign key values always refer to existing primary key values?|Entity Integrity|Referential Integrity|Domain Integrity|Key Integrity|b
+Which operation is used to combine records from two or more tables in SQL?|JOIN|MERGE|COMBINE|UNION|a
+Which of the following is true about a foreign key?|It uniquely identifies a record|It can have duplicate values|It cannot be null|It is always a primary key|b
+Which of the following statements is used to change data in a table?|UPDATE|INSERT|ALTER|SELECT|a
+In SQL, which clause is used to sort the result set?|WHERE|ORDER BY|GROUP BY|HAVING|b
+Which of the following is used to define the structure of a database?|DML|DCL|DDL|TCL|c
+What is the full form of ACID in database transactions?|Atomicity, Consistency, Isolation, Durability|Access, Control, Integrity, Data|Atomicity, Concurrency, Integration, Durability|Accuracy, Consistency, Isolation, Data|a
+Which of the following commands is used to remove a table from the database permanently?|DELETE|DROP|TRUNCATE|REMOVE|b
+Which SQL constraint ensures that a column cannot have a NULL value?|PRIMARY KEY|CHECK|NOT NULL|DEFAULT|c
